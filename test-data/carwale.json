@@ -1,0 +1,23 @@
+{
+  "search": {
+    "sampleModel": "Brezza"
+  },
+  "vehicle": {
+    "makeSlug": "maruti-suzuki",
+    "modelSlug": "brezza",
+    "displayName": "Maruti Brezza"
+  },
+  "city": {
+    "slug": "mumbai",
+    "name": "Mumbai"
+  },
+  "routes": {
+    "home": "/",
+    "newCars": "/new-cars/",
+    "usedCars": "/used/",
+    "sellCar": "/used/sell-car/",
+    "valuation": "/used/carvaluation/",
+    "onRoadPrice": "/maruti-suzuki-cars/brezza/price-in-mumbai/",
+    "buyUsedCars": "/used/mumbai/"
+  }
+}

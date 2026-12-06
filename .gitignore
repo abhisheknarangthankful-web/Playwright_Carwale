@@ -1,0 +1,16 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+reports/*
+!reports/.gitkeep
+screenshots/*
+!screenshots/.gitkeep
+logs/*
+!logs/.gitkeep
+.env
+.env.*
+!.env.example
+playwright/.auth/
+storage-state*.json
+allure-results/
